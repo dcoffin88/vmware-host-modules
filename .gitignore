@@ -1,0 +1,12 @@
+vmmon-only/
+vmnet-only/
+*.o
+*.mod
+*.ko
+.*.cmd
+*.mod.c
+*.tar
+.tmp_versions
+.cache.mk
+Module.symvers
+modules.order
